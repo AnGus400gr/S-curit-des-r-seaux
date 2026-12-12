@@ -30,7 +30,7 @@ La base renvoie tous les utilisateurs et l'application connecte le premier : **a
 ### Preuve
 - Requête : `POST /rest/user/login`, corps JSON `{"email":"' OR 1=1--","password":"test"}` (modifiée dans Burp Repeater).
 - Réponse : `HTTP/1.1 200 OK` avec un token d'authentification pour `admin@juice-sh.op`.
-- Capture : voir [captures](mission1).
+- Capture : voir [captures](captures/mission1).
 
 ### Défense
 Requête **paramétrée** (prepared statement) : la saisie est transmise séparément du code SQL, donc elle ne peut plus en changer le sens (`' OR 1=1--` serait traité comme un email littéral, introuvable). En appui : compte de base de données aux **droits minimaux**. Échapper les caractères à la main ne suffit pas.
@@ -70,7 +70,7 @@ sqlmap confirme : **injection UNION**, **SQLite**, **10 colonnes** — identique
 
 ### Preuve
 - Requête : `GET /rest/products/search?q=...` avec le payload UNION (Burp Repeater), réponse `200` contenant emails + hash MD5.
-- Capture : voir [captures](mission2).
+- Capture : voir [captures](captures/mission2).
 
 ### Défenses
 1. **Requête paramétrée** (corrige la faille).
