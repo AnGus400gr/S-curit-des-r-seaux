@@ -1,0 +1,24 @@
+# Nmap 7.99 scan initiated Sat Dec 12 04:01:17 2026 as: /usr/lib/nmap/nmap --privileged -sV -oN /home/kali/tp2-traces/scan-lan.txt 172.22.0.12,13,14
+Nmap scan report for 172.22.0.12
+Host is up (0.0000040s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE SERVICE VERSION
+3306/tcp open  mysql   MySQL 8.0.43
+MAC Address: 02:2B:91:F5:21:9C (Unknown)
+
+Nmap scan report for 172.22.0.13
+Host is up (0.0000030s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT    STATE SERVICE     VERSION
+139/tcp open  netbios-ssn Samba smbd 4
+445/tcp open  netbios-ssn Samba smbd 4
+MAC Address: 86:82:AC:8B:B6:1A (Unknown)
+
+Nmap scan report for 172.22.0.14
+Host is up (0.0000030s latency).
+All 1000 scanned ports on 172.22.0.14 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 2E:DF:31:EA:D8:69 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 12 04:01:29 2026 -- 3 IP addresses (3 hosts up) scanned in 11.82 seconds
