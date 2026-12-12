@@ -78,19 +78,9 @@ sqlmap confirme : **injection UNION**, **SQLite**, **10 colonnes** — identique
 
 ---
 
-## Fil rouge
-
-Dans les deux missions, la même cause : **une donnée envoyée par l'utilisateur est traitée comme du code par le serveur** (famille **A05 Injection**, OWASP Top 10 2025). La même parade de base : ne jamais mélanger la saisie au code de la requête (requête paramétrée), et limiter droits et fuites d'information pour réduire l'impact.
-
 | Attaque | Ce qui l'a permise | Défense (côté dev) |
 |---|---|---|
 | SQL injection (login) | saisie mélangée au code de la requête | requête paramétrée + compte BDD aux droits minimaux |
 | SQL injection (UNION) | saisie mélangée au code + erreurs SQL affichées | requête paramétrée + messages d'erreur avares |
 
 ---
-
-## Traces / captures
-
-- `captures/m1-login-sqli.png` — requête Burp modifiée + réponse 200 (admin).
-- `captures/m2-union-sqli.png` — requête UNION + réponse (emails + hash).
-- `captures/m2-sqlmap.png` — conclusion sqlmap (UNION, SQLite, 10 colonnes).
